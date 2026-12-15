@@ -1,0 +1,35 @@
+{
+ "name": "Mon espace",
+ "short_name": "Mon espace",
+ "description": "Mon application personnelle de productivité",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f4f5f3",
+ "theme_color": "#5f8a85",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Nouvelle tâche",
+   "url": "./?a=task"
+  },
+  {
+   "name": "Vider ma tête",
+   "url": "./?a=inbox"
+  }
+ ]
+}
